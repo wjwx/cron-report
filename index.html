@@ -27,19 +27,36 @@
 </head>
 <body>
 <h1>📊 Cron 任务执行报告</h1>
-<div class="sub">生成时间: 2026-12-03 15:02:47 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
+<div class="sub">生成时间: 2026-12-04 07:14:40 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
 
 <details class="job" open>
   <summary>
     <span class="job-name">美股趋势动量-21:00信号</span>
     <span class="job-meta">0 21 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
-    ❌
-    <span class="job-last">2026-12-02T21:16</span>
+    ✅
+    <span class="job-last">2026-12-03T21:12</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
-    <div class="runs"><details><summary><code>2026-12-02_21-15-45</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-12-01
+    
+    <div class="runs"><details><summary><code>2026-12-03_21-12-17</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-12-02
+策略: MA50+63日动量入场, 前3只 | 连续2日破MA50卖出 | 10日冷静期 | QQQ&lt;MA200不开新仓
+🛑 大盘过滤: 有 2 只符合条件但不新开仓 (QQQ在MA200下方)</p>
+<p>📊 当前持仓 (1只):
+   🟢 AAPL   95股 | 成本 $344.17 | 现价 $350.95 | +1.97%</p>
+<p>💰 现金: $47,254
+📈 总资产: $80,594 | 累计: -19.41%
+🧭 🛑 不开新仓 | QQQ 666.26 vs MA200 683.73 (-2.6%)</p>
+<p>🌡 宏观快照 | 12-03
+QQQ 666.26 ↓ MA200 685.34 (-2.8%, 均线斜率+0.70%)
+VIX 21.75 (vs 20日均 23.55, -7.6%)
+VXN 26.46 (vs 20日均 32.61) ← QQQ对标
+DXY 104.89 ↑ MA200 100.34
+背离 VXN-VIX +4.7 (历史65分位)
+📐 恐慌窗口: VIX口径 0/3 | VXN口径 0/3 | 双轨齐高 0/1
+📊 同状态历史(6个月 均值/中位/胜率): +5.9%/+10.4%/胜率64% | 1年 +19.8%/78%
+   状态: QQQ下MA200+美元强
+😐 无恐慌窗口, 常规波动</p></div></details><details><summary><code>2026-12-02_21-15-45</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-12-01
 策略: MA50+63日动量入场, 前3只 | 连续2日破MA50卖出 | 10日冷静期 | QQQ&lt;MA200不开新仓
 🛑 大盘过滤: 有 1 只符合条件但不新开仓 (QQQ在MA200下方)</p>
 <p>📊 当前持仓 (1只):
@@ -244,14 +261,7 @@ DXY 103.68 ↑ MA200 99.99
    🟢 TSLA   87股 | 成本 $378.05 | 现价 $397.45 | +5.13%
    🔴 AMZN   70股 | 成本 $270.87 | 现价 $267.44 | -1.27%</p>
 <p>💰 现金: $58
-📈 总资产: $87,070 | 累计: -12.93%</p></div></details><details><summary><code>2026-11-12_21-02-53</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-11-11
-策略: MA50入场 + 63日动量 &gt; 0, 前3只, 跌破MA50卖出</p>
-<p>📊 当前持仓 (3只):
-   🟢 AAPL   95股 | 成本 $344.17 | 现价 $355.63 | +3.33%
-   🟢 TSLA   87股 | 成本 $378.05 | 现价 $390.84 | +3.38%
-   🔴 AMZN   70股 | 成本 $270.87 | 现价 $266.17 | -1.74%</p>
-<p>💰 现金: $58
-📈 总资产: $86,477 | 累计: -13.52%</p></div></details></div>
+📈 总资产: $87,070 | 累计: -12.93%</p></div></details></div>
   </div>
 </details>
 <details class="job" open>
@@ -645,12 +655,14 @@ DXY 103.68 ↑ MA200 99.99
     <span class="job-name">模拟持仓-14:50卖出</span>
     <span class="job-meta">50 14 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
-    ❌
-    <span class="job-last">2026-12-02T15:09</span>
+    ✅
+    <span class="job-last">2026-12-03T15:02</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
-    <div class="runs"><details><summary><code>2026-12-02_14-50-20</code> </summary><div class="run-body"><p>📉 A股模拟卖出 | 2026-12-02</p>
+    
+    <div class="runs"><details><summary><code>2026-12-03_15-02-50</code> </summary><div class="run-body"><p>📉 A股模拟卖出 | 2026-12-03</p>
+<p>😴 空仓 — 无持仓需要管理</p>
+<p>💰 现金: ¥844,826</p></div></details><details><summary><code>2026-12-02_14-50-20</code> </summary><div class="run-body"><p>📉 A股模拟卖出 | 2026-12-02</p>
 <p>😴 空仓 — 无持仓需要管理</p>
 <p>💰 现金: ¥844,826</p></div></details><details><summary><code>2026-12-01_14-51-11</code> </summary><div class="run-body"><p>📉 A股模拟卖出 | 2026-12-01</p>
 <p>😴 空仓 — 无持仓需要管理</p>
@@ -726,16 +738,7 @@ logout success!
 <p>📊 当前持仓 (1只):
    🟢 拓普集团     601689  6200股 | 成本 44.99 | 现价 50.28 | +11.76%</p>
 <p>💰 现金: ¥556,180
-📈 总资产: ¥867,916 | 累计: -13.21%</p></div></details><details><summary><code>2026-11-12_14-56-58</code> </summary><div class="run-body"><p>login success!
-logout success!
-login success!
-logout success!
-📉 A股模拟卖出 | 2026-11-12</p>
-<p>📊 当前持仓 (2只):
-   🟢 拓普集团     601689  6200股 | 成本 44.99 | 现价 50.49 | +12.22%
-   🟡 华力创通     300045  21000股 | 成本 14.32 | 现价 13.42 | -6.28%</p>
-<p>💰 现金: ¥284,793
-📈 总资产: ¥879,651 | 累计: -12.03%</p></div></details></div>
+📈 总资产: ¥867,916 | 累计: -13.21%</p></div></details></div>
   </div>
 </details>
 <details class="job" open>
