@@ -27,7 +27,7 @@
 </head>
 <body>
 <h1>📊 Cron 任务执行报告</h1>
-<div class="sub">生成时间: 2026-12-10 08:13:15 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
+<div class="sub">生成时间: 2026-12-10 09:40:55 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
 
 <details class="job" open>
   <summary>
@@ -35,7 +35,7 @@
     <span class="job-meta">0 21 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-08T21:14</span>
+    <span class="job-last">2026-12-10T08:13</span>
   </summary>
   <div class="job-detail">
     <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
@@ -314,7 +314,9 @@ DXY 103.68 ↑ MA200 99.99
   </summary>
   <div class="job-detail">
     <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
-    <div class="runs"><details><summary><code>2026-12-09_09-38-57</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-09</p>
+    <div class="runs"><details><summary><code>2026-12-10_09-40-51</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-10</p>
+<p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
+今日不买入</p></div></details><details><summary><code>2026-12-09_09-38-57</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-09</p>
 <p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
 今日不买入</p></div></details><details><summary><code>2026-12-08_09-37-58</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-08</p>
 <p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
@@ -340,12 +342,25 @@ DXY 103.68 ↑ MA200 99.99
     <span class="job-name">美股映射A股-信号</span>
     <span class="job-meta">50 8 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
-    ✅
-    <span class="job-last">2026-12-09T09:38</span>
+    ❌
+    <span class="job-last">2026-12-10T09:05</span>
   </summary>
   <div class="job-detail">
-    
-    <div class="runs"><details><summary><code>2026-12-09_09-03-17</code> </summary><div class="run-body"><p>🇨🇳 美股映射A股 | 2026-12-09</p>
+    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
+    <div class="runs"><details><summary><code>2026-12-10_09-03-55</code> </summary><div class="run-body"><p>🇨🇳 美股映射A股 | 2026-12-10</p>
+<p>🚪 大盘门: 🔒 关 (HS300 3900.55 vs MA200 4585.13 (-14.9%))</p>
+<p>📊 美股 20 日动量:
+     MA    → 600570 恒生电子: +8.1%
+     MRVL  → 603986 兆易创新: -1.7%
+     AVGO  → 600183 生益科技: -5.0%
+     SNPS  → 688521 芯原股份: -15.9%
+     ORCL  → 601138 工业富联: -28.1%
+     WDC   → 603986 兆易创新: -31.3%
+     STX   → 603986 兆易创新: -32.3%</p>
+<p>⚪ 今日无信号 (无美股 20 日涨幅 &gt;12%)</p>
+<p>📦 空仓</p>
+<p>🔒 大盘门关闭 — 今日不交易, 仅观察</p>
+<p>💰 现金 ¥1,000,000 | 初始 ¥1,000,000</p></div></details><details><summary><code>2026-12-09_09-03-17</code> </summary><div class="run-body"><p>🇨🇳 美股映射A股 | 2026-12-09</p>
 <p>🚪 大盘门: 🔒 关 (HS300 3900.55 vs MA200 4585.13 (-14.9%))</p>
 <p>📊 美股 20 日动量:
      MA    → 600570 恒生电子: +8.1%
@@ -471,12 +486,27 @@ DXY 103.68 ↑ MA200 99.99
     <span class="job-name">美股每日情报-08:15</span>
     <span class="job-meta">30 8 * * *</span>
     <span class="badge" style="background:#16a34a">ok</span>
-    ✅
-    <span class="job-last">2026-12-09T09:38</span>
+    ❌
+    <span class="job-last">2026-12-10T08:47</span>
   </summary>
   <div class="job-detail">
-    
-    <div class="runs"><details><summary><code>2026-12-09_09-03-23</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-09 09:03
+    <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
+    <div class="runs"><details><summary><code>2026-12-10_08-31-02</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-10 08:31
+🧑💻 X大V (@aleabitoreddit):
+  • 2026-12-08 09:27 [BTC,CRCL] In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that: - "It could not be determined how severe the n</p>
+<p>🦈 大空头/做空:
+  • [12-09] Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners. - MarketWatch — MarketWatch
+  • [12-09] Michael Burry Revealed a CrowdStrike Short on Tuesday. A 60-Year-Old Who Bought 1,000 Shares at $129 Just Watched It Fall 3%. Here's What's Left of His $122,000 Gain - 24/7 Wall St. — 24/7 Wall St.
+  • [12-09] Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears - Yahoo Finance — Yahoo Finance
+  • [12-09] 'Big Short' Michael Burry says bitcoin's price is still 'laughable' after quantum leap downward - Business Insider — Business Insider</p>
+<p>🏦 机构/对冲基金:
+  • [12-09] Fund managers turn to cash amid tech sell-off - The Malaysian Reserve — The Malaysian Reserve
+  • [12-09] KOSPI falls over 1% as foreign and institutional investors sell, Samsung and SK hynix drop 2 to 3% - 머니투데이 — 머니투데이</p>
+<p>📰 市场/宏观:
+  • [12-10] Seoul stocks open sharply higher after Fed's rate hike - The Korea Times — The Korea Times
+  • [12-09] Here's how the Federal Reserve's latest rate hike could affect you - PBS — PBS
+  • [12-09] Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ — WSJ
+  • [12-09] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera — Al Jazeera</p></div></details><details><summary><code>2026-12-09_09-03-23</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-09 09:03
 🧑💻 X大V (@aleabitoreddit):
   • 2026-12-08 09:27 [BTC,CRCL] In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that: - "It could not be determined how severe the n
   • 2026-12-08 07:40 [MU,SKHY,WDC] Just to add random color: - DRAM ( $MU / $SKHY ): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). HBM and server D
@@ -712,25 +742,7 @@ DXY 103.68 ↑ MA200 99.99
   • [11-26] Silver (XAG) Forecast: Fed Rate Hike Outlook Keeps Sellers in Control - FXEmpire — FXEmpire
   • [11-25] Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos — ABC News - Breaking News, Latest News and Videos
   • [11-25] Fed's favored inflation gauge rose in October ahead of expected Fed rate hike next month - Fox Business — Fox Business
-  • [11-25] Fed policymakers at odds over causes of high inflation - Reuters — Reuters</p></div></details><details><summary><code>2026-11-25_08-31-27</code> </summary><div class="run-body"><p>📰 美股每日情报 | 11-25 08:31
-🧑💻 X大V (@aleabitoreddit):
-  • 2026-11-23 22:00 [NVDA] THE AI TRADE IS BACK $NVDA Board Reinstates Jensen Huang as CEO
-  • 2026-11-23 12:05 [NVDA] President Trump: "I hope the Board of Nvidia rehires Jensen Huang" Jensen's return to $NVDA is looking a lot more likely. Especially with th</p>
-<p>🦈 大空头/做空:
-  • [11-24] Global Hedge Funds Lose More Than 3% in One Week as AI Stock Rout Deals Biggest Blow Since April Last Year - BigGo Finance — BigGo Finance
-  • [11-24] Prescient Investment Capital Targets AI and Tech Stocks With a Long/Short Hedge Fund - VINnews — VINnews
-  • [11-24] Michael Burry cuts Nvidia puts by 75%, exits semiconductor ETF puts (NVDA:NASDAQ) - Seeking Alpha — Seeking Alpha
-  • [11-24] Michael Burry Sold Half His NVIDIA Puts Before Huang's Return Sparked a 31% Rally - Yahoo Finance — Yahoo Finance</p>
-<p>🏦 机构/对冲基金:
-  • [11-24] S&amp;P 500 positioning hits sweet spot for forward returns, Goldman says - StreetInsider — StreetInsider
-  • [11-23] Hedge funds post worst week since April 2025, sparks defensive shift - Reuters — Reuters
-  • [11-23] Goldman Sachs: Hedge Fund VIPs Crushed — And the Next Trap Is Already Set - The Dark Side Of The Boom — The Dark Side Of The Boom
-  • [11-23] “Selling Surges Despite Strong Earnings”: Wall Street’s AI Investment Sentiment Weakens as Deteriorating Big Tech Cash Flow and U.S. Political Risks Fuel Bubble Concerns - https://economy.ac/ — https://economy.ac/</p>
-<p>📰 市场/宏观:
-  • [11-24] Most Fed Regional Boards Wanted to Raise Rates in October - Bloomberg.com — Bloomberg.com
-  • [11-24] The New York Fed’s John Williams Won’t Rule Out Back-to-Back Rate Hikes - 24/7 Wall St. — 24/7 Wall St.
-  • [11-24] Home Price Growth Held Steady in September - Realtor.com — Realtor.com
-  • [11-24] Billionaire Bill Ackman Just Warned the Fed Could Trigger a Recession on December 9. Here’s How - 24/7 Wall St. — 24/7 Wall St.</p></div></details></div>
+  • [11-25] Fed policymakers at odds over causes of high inflation - Reuters — Reuters</p></div></details></div>
   </div>
 </details>
 <details class="job" open>
@@ -1237,13 +1249,20 @@ CRON_SILENT</p></div></details></div>
   <summary>
     <span class="job-name">Serenity X 帖子抓取 08:00</span>
     <span class="job-meta">0 8 * * 1-5</span>
-    <span class="badge" style="background:#16a34a">ok</span>
+    <span class="badge" style="background:#dc2626">error</span>
     ❌
-    <span class="job-last">2026-12-09T08:21</span>
+    <span class="job-last">2026-12-10T08:31</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: "><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
-    <div class="runs"><details><summary><code>2026-12-09_08-03-07</code> </summary><div class="run-body"><p>{
+    <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
+    <div class="runs"><details><summary><code>2026-12-10_08-30-09</code> <span class="badge" style="background:#dc2626">script failed</span></summary><div class="run-body"><h1>Cron Job: Serenity X 帖子抓取 08:00</h1>
+<p><strong>Job ID:</strong> bf4a44dcabf7
+<strong>Run Time:</strong> 2026-12-10 08:30:09
+<strong>Mode:</strong> no_agent (script)
+<strong>Status:</strong> script failed</p>
+<p>Script exited with code 1
+stdout:
+No tweets extracted. Is Chrome running and logged into x.com?</p></div></details><details><summary><code>2026-12-09_08-03-07</code> </summary><div class="run-body"><p>{
   "source": "chrome_dom",
   "total_fetched": 4,
   "new_added": 1,
@@ -1825,68 +1844,6 @@ No tweets extracted. Is Chrome running and logged into x.com?</p></div></details
       "source_url": "https://x.com/aleabitoreddit/status/2123335230870392843"
     }
   ]
-}</p></div></details><details><summary><code>2026-11-19_08-03-16</code> </summary><div class="run-body"><p>{
-  "source": "chrome_dom",
-  "total_fetched": 9,
-  "new_added": 8,
-  "posts": [
-    {
-      "id": "2123173088598938033",
-      "text": "$GOOGL\n releases benchmarks for  Gemini 4 Neon, ahead of \n$ANT\n IPO.",
-      "created_at_beijing": "2026-11-19 05:54:45 +0800",
-      "beijing_date": "2026-11-19",
-      "source_url": "https://x.com/aleabitoreddit/status/2123173088598938033"
-    },
-    {
-      "id": "2123152181134234071",
-      "text": "Woah, the charts mapping the recent AI crash is insane. \n\nNet momentum exposure went from ~60% of hedge fund equity at the peak down to 8%.\n\nThe weeks before Nov 13 also saw the heaviest net selling of global tech stocks in the past 9 years.\n\nPer Goldman Sachs prime data.",
-      "created_at_beijing": "2026-11-19 04:31:40 +0800",
-      "beijing_date": "2026-11-19",
-      "source_url": "https://x.com/aleabitoreddit/status/2123152181134234071"
-    },
-    {
-      "id": "2123137705597120613",
-      "text": "Situational Awareness 2.0 is coming. \n\nI think Leopold's early ideas were directionally right from \n$SNDK\n to \n$BE\n. \n\nEven his recent ones like Taiyo Yuden, I do see MLCCs becoming a bottleneck in 2027. \n\nUnfortunately, due to excessive leverage and crowded longs... Positioning left",
-      "created_at_beijing": "2026-11-19 03:34:09 +0800",
-      "beijing_date": "2026-11-19",
-      "source_url": "https://x.com/aleabitoreddit/status/2123137705597120613"
-    },
-    {
-      "id": "2123126925908742463",
-      "text": "Did you listen Citibank?\n\nWhen I first took positions in $SOI, Citi reacted to my analysis and warned: \"investor expectations for Photonics-SOI growth might be excessive\"\n\nSoitec back then had:\n-&gt; $25M in Photonics-SOI revenue, with no guidance... when Citi published their note.",
-      "created_at_beijing": "2026-11-19 02:51:19 +0800",
-      "beijing_date": "2026-11-19",
-      "source_url": "https://x.com/aleabitoreddit/status/2123126925908742463"
-    },
-    {
-      "id": "2123116246183088517",
-      "text": "On the bright side, capital flowing from other sectors + semis to a successful \n$ANT\n IPO...\n\nwill eventually flow back into semi balance sheets over the long run. Circle of life. but for semis.\n\nIf we look at Anthropic's $900.9B of eventual purchase agreements:\n\n- \n$AVGO\n +",
-      "created_at_beijing": "2026-11-19 02:08:53 +0800",
-      "beijing_date": "2026-11-19",
-      "source_url": "https://x.com/aleabitoreddit/status/2123116246183088517"
-    },
-    {
-      "id": "2123100162616951229",
-      "text": "A faction of \n$NVDA\n board are now pushing for Jensen Huang to return as CEO per Semafor.\n\nI hope the market’s reaction, even after record earnings…\n\nsends a message to the rest of the board.",
-      "created_at_beijing": "2026-11-19 01:04:58 +0800",
-      "beijing_date": "2026-11-19",
-      "source_url": "https://x.com/aleabitoreddit/status/2123100162616951229"
-    },
-    {
-      "id": "2123080934362845437",
-      "text": "Does anyone remember the days…\n\nWhen \n$NVDA\n disclosing an additional $111B+ in primarily memory procurement in a single quarter…\n\nwas good news for memory names like \n$MU\n and SK Hynix?",
-      "created_at_beijing": "2026-11-18 23:48:34 +0800",
-      "beijing_date": "2026-11-18",
-      "source_url": "https://x.com/aleabitoreddit/status/2123080934362845437"
-    },
-    {
-      "id": "2123067177905643769",
-      "text": "Now that we're close to 2027 it's a good idea to stress test downside scenarios where you have:\n\n1. Capex cuts past 2028 \n2. Stranded Compute / DC Slowdowns \n3. Finance deterioration (base case)\n4. 2x+ rate hikes\n\nWorking in parallel and see what happens with valuations of AI",
-      "created_at_beijing": "2026-11-18 22:53:54 +0800",
-      "beijing_date": "2026-11-18",
-      "source_url": "https://x.com/aleabitoreddit/status/2123067177905643769"
-    }
-  ]
 }</p></div></details></div>
   </div>
 </details>
@@ -1894,13 +1851,16 @@ No tweets extracted. Is Chrome running and logged into x.com?</p></div></details
   <summary>
     <span class="job-name">Serenity X to A-share Weixin 08:50</span>
     <span class="job-meta">50 8 * * 1-5</span>
-    <span class="badge" style="background:#dc2626">error</span>
+    <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-09T10:06</span>
+    <span class="job-last">2026-12-10T09:24</span>
   </summary>
   <div class="job-detail">
     <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
-    <div class="runs"><details><summary><code>2026-12-09_10-05-15</code> <span class="badge" style="background:#dc2626">script failed</span></summary><div class="run-body"><h1>Cron Job: Serenity X to A-share Weixin 08:50</h1>
+    <div class="runs"><details><summary><code>2026-12-10_09-04-41</code> </summary><div class="run-body"><p>📊 Serenity A股评分</p>
+<p>2026-12-10
+候选: 0只</p>
+<p>（今日大V帖子未命中策略主题，无买入信号）</p></div></details><details><summary><code>2026-12-09_10-05-15</code> <span class="badge" style="background:#dc2626">script failed</span></summary><div class="run-body"><h1>Cron Job: Serenity X to A-share Weixin 08:50</h1>
 <p><strong>Job ID:</strong> c2d35a1cd9d3
 <strong>Run Time:</strong> 2026-12-09 10:05:15
 <strong>Mode:</strong> no_agent (script)
@@ -2227,36 +2187,7 @@ $NVDA
 <strong>Run Time:</strong> 2026-11-20 17:58:06
 <strong>Mode:</strong> no_agent (script)
 <strong>Status:</strong> script failed</p>
-<p>Script timed out after 3600s: /Users/wangjing/.hermes/scripts/serenity_score_weixin.py</p></div></details><details><summary><code>2026-11-19_09-22-19</code> </summary><div class="run-body"><p>📊 Serenity A股评分</p>
-<p>🆕 来源帖子:
-  • —  Now that we're close to 2027 it's a good idea to stress test downside scenarios 
-  • MU, NVDA  Does anyone remember the days…</p>
-<p>When 
-$NVDA
- disclosing an additional $111B+ in 
-  • NVDA  A faction of 
-$NVDA
- board are now pushing for Jensen Huang to return as CEO per
-  • ANT, AVGO  On the bright side, capital flowing from other sectors + semis to a successful </p>
-<p>• SOI  Did you listen Citibank?</p>
-<p>When I first took positions in $SOI, Citi reacted to m
-  • BE, SNDK  Situational Awareness 2.0 is coming. </p>
-<p>I think Leopold's early ideas were direct
-  • —  Woah, the charts mapping the recent AI crash is insane. </p>
-<p>Net momentum exposure 
-  • ANT, GOOGL  $GOOGL
- releases benchmarks for  Gemini 4 Neon, ahead of 
-$ANT
- IPO.</p>
-<p>2026-11-19信号 → 2026-11-19交易
-候选: 19只</p>
-<p>Top 5:
-1. 300308 中际旭创 11.14分 (AVGO,NVDA +3.9%)
-2. 601138 工业富联 10.68分 (AVGO,NVDA +3.9%)
-3. 300502 新易盛 10.55分 (AVGO,NVDA +3.9%)
-4. 002371 北方华创 6.75分 (AVGO,MU,NVDA +3.9%)
-5. 688008 澜起科技 6.08分 (AVGO,MU,NVDA +3.9%)</p>
-<p>排名变化: 无</p></div></details></div>
+<p>Script timed out after 3600s: /Users/wangjing/.hermes/scripts/serenity_score_weixin.py</p></div></details></div>
   </div>
 </details>
 <details class="job" open>
@@ -2296,11 +2227,25 @@ $ANT
     <span class="job-meta">0 7 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-09T07:18</span>
+    <span class="job-last">2026-12-10T08:29</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
-    <div class="runs"><details><summary><code>2026-12-09_07-00-28</code> </summary><div class="run-body"><p>AAOI: +1 rows
+    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
+    <div class="runs"><details><summary><code>2026-12-10_08-13-19</code> </summary><div class="run-body"><p>JD: +1 rows
+  LITE: +1 rows
+  MELI: +1 rows
+  META: +1 rows
+  MSFT: +1 rows
+  MU: +1 rows
+  NBIS: +1 rows
+  NVDA: +1 rows
+  PL: +1 rows
+  RKLB: +1 rows
+  TSLA: +1 rows
+  TSM: +1 rows
+  UBER: +1 rows</p>
+<p>Done. Updated=13, Skipped=11, Failed=0
+美股数据已下载,收到了吗?</p></div></details><details><summary><code>2026-12-09_07-00-28</code> </summary><div class="run-body"><p>AAOI: +1 rows
   AAPL: +1 rows
   AMD: +1 rows
   AMZN: +1 rows
@@ -2512,29 +2457,6 @@ $ANT
   UBER: +2 rows</p>
 <p>Done. Updated=22, Skipped=1, Failed=0
 美股数据已下载,收到了吗?</p></div></details><details><summary><code>2026-11-20_07-00-26</code> </summary><div class="run-body"><p>AAOI: +1 rows
-  AAPL: +1 rows
-  AMD: +1 rows
-  AMZN: +1 rows
-  ASML: +1 rows
-  ASTS: +1 rows
-  AVGO: +1 rows
-  DASH: +1 rows
-  HIMX: +1 rows
-  JD: +1 rows
-  LITE: +1 rows
-  MELI: +1 rows
-  META: +1 rows
-  MSFT: +1 rows
-  MU: +1 rows
-  NBIS: +1 rows
-  NVDA: +1 rows
-  PL: +1 rows
-  RKLB: +1 rows
-  TSLA: +1 rows
-  TSM: +1 rows
-  UBER: +1 rows</p>
-<p>Done. Updated=22, Skipped=1, Failed=0
-美股数据已下载,收到了吗?</p></div></details><details><summary><code>2026-11-19_07-14-48</code> </summary><div class="run-body"><p>AAOI: +1 rows
   AAPL: +1 rows
   AMD: +1 rows
   AMZN: +1 rows
