@@ -27,7 +27,7 @@
 </head>
 <body>
 <h1>📊 Cron 任务执行报告</h1>
-<div class="sub">生成时间: 2026-12-11 15:02:42 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
+<div class="sub">生成时间: 2026-12-14 07:12:49 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
 
 <details class="job" open>
   <summary>
@@ -35,11 +35,27 @@
     <span class="job-meta">0 21 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-11T01:01</span>
+    <span class="job-last">2026-12-11T21:10</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
-    <div class="runs"><details><summary><code>2026-12-11_00-43-48</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-12-09
+    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
+    <div class="runs"><details><summary><code>2026-12-11_21-09-13</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-12-10
+策略: MA50+63日动量入场, 前3只 | 连续2日破MA50卖出 | 10日冷静期 | QQQ&lt;MA200不开新仓</p>
+<p>📊 当前持仓 (1只):
+   🔴 AAPL   95股 | 成本 $344.17 | 现价 $341.43 | -0.80% ⚠️1日破MA50</p>
+<p>💰 现金: $47,254
+📈 总资产: $79,690 | 累计: -20.31%
+🧭 🛑 不开新仓 | QQQ 632.60 vs MA200 685.09 (-7.7%)</p>
+<p>🌡 宏观快照 | 12-11
+QQQ 632.60 ↓ MA200 686.52 (-7.9%, 均线斜率+0.64%)
+VIX 25.71 (vs 20日均 24.33, +5.7%)
+VXN 34.14 (vs 20日均 33.32) ← QQQ对标
+DXY 105.12 ↑ MA200 100.55
+背离 VXN-VIX +8.4 (历史87分位)
+📐 恐慌窗口: VIX口径 0/3 | VXN口径 1/3 | 双轨齐高 1/1
+📊 同状态历史(6个月 均值/中位/胜率): +5.9%/+10.4%/胜率64% | 1年 +19.8%/78%
+   状态: QQQ下MA200+美元强
+🔥 恐慌窗口已触发, 历史6M胜率88-95%</p></div></details><details><summary><code>2026-12-11_00-43-48</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-12-09
 策略: MA50+63日动量入场, 前3只 | 连续2日破MA50卖出 | 10日冷静期 | QQQ&lt;MA200不开新仓
 🛑 大盘过滤: 有 3 只符合条件但不新开仓 (QQQ在MA200下方)</p>
 <p>📊 当前持仓 (1只):
@@ -282,24 +298,6 @@ DXY 104.06 ↑ MA200 100.07
 📐 恐慌窗口: VIX口径 1/3 | VXN口径 1/3 | 双轨齐高 1/1
 📊 同状态历史(6个月 均值/中位/胜率): +5.9%/+10.4%/胜率64% | 1年 +19.8%/78%
    状态: QQQ下MA200+美元强
-🔥 恐慌窗口已触发, 历史6M胜率88-95%</p></div></details><details><summary><code>2026-11-20_22-14-22</code> </summary><div class="run-body"><p>🇺🇸 美股趋势动量 | 2026-11-19
-策略: MA50+63日动量入场, 前3只 | 连续2日破MA50卖出 | 10日冷静期 | QQQ&lt;MA200不开新仓</p>
-<p>📊 当前持仓 (3只):
-   🟢 AAPL   95股 | 成本 $344.17 | 现价 $349.21 | +1.46%
-   🔴 TSLA   87股 | 成本 $378.05 | 现价 $374.41 | -0.96% ⚠️1日破MA50
-   🔴 AMZN   70股 | 成本 $270.87 | 现价 $257.37 | -4.98%</p>
-<p>💰 现金: $58
-📈 总资产: $83,822 | 累计: -16.18%
-🧭 🛑 不开新仓 | QQQ 659.51 vs MA200 681.80 (-3.3%)</p>
-<p>🌡 宏观快照 | 11-20
-QQQ 645.04 ↓ MA200 683.33 (-5.6%, 均线斜率+0.93%)
-VIX 30.34 (vs 20日均 21.42, +41.6%)
-VXN 36.48 (vs 20日均 30.16) ← QQQ对标
-DXY 103.70 ↑ MA200 100.03
-背离 VXN-VIX +6.1 (历史78分位)
-📐 恐慌窗口: VIX口径 1/3 | VXN口径 1/3 | 双轨齐高 1/1
-📊 同状态历史(6个月 均值/中位/胜率): +5.9%/+10.4%/胜率64% | 1年 +19.8%/78%
-   状态: QQQ下MA200+美元强
 🔥 恐慌窗口已触发, 历史6M胜率88-95%</p></div></details></div>
   </div>
 </details>
@@ -501,11 +499,38 @@ DXY 103.70 ↑ MA200 100.03
     <span class="job-meta">30 8 * * *</span>
     <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-11T08:43</span>
+    <span class="job-last">2026-12-13T09:03</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
-    <div class="runs"><details><summary><code>2026-12-11_08-41-46</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-11 08:41
+    <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
+    <div class="runs"><details><summary><code>2026-12-13_08-47-06</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-13 08:47
+🦈 大空头/做空:
+  • [12-12] Nebius Stock Flashes a Death Cross as Neocloud Risks Mount and Michael Burry’s Short Thesis Plays Out - Benzinga — Benzinga
+  • [12-12] AI Supervision “Could Be Bigger Than Cybersecurity,” Says Palo Alto’s CEO. Michael Burry Is Short. Who’s Right? - TIKR.com — TIKR.com
+  • [12-12] Palo Alto’s CEO Sees “$1 Trillion Tech Debt” Paid Down in the Next Few Years. Michael Burry Is Short. Who’s Right? - TIKR.com — TIKR.com
+  • [12-11] Billionaire Paul Marshall's Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock - 24/7 Wall St. — 24/7 Wall St.</p>
+<p>🏦 机构/对冲基金:
+  • [12-12] Billionaire David Booth's Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft - 24/7 Wall St. — 24/7 Wall St.
+  • [12-11] AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One - Benzinga — Benzinga</p>
+<p>📰 市场/宏观:
+  • [12-12] Gold Braves Hawkish Fed - Howl.Link — Howl.Link
+  • [12-12] Bitcoin Fed Rate Hike: Why $50K Slipped on Dec. 9, 2026 - Memeburn — Memeburn
+  • [12-12] 10-year Treasury yield falls below September level, suggesting potential peak - Crypto Briefing — Crypto Briefing
+  • [12-12] The "AI Blind Spot" Lurking in the Fed's Rate-Hike Cycle: Labor Share Hits Record Low as Productivity Revolution Rattles Monetary Policy - BigGo Finance — BigGo Finance</p></div></details><details><summary><code>2026-12-12_08-38-58</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-12 08:38
+🦈 大空头/做空:
+  • [12-11] The Big Short’s Michael Burry Buys More Adobe at 7 Times Earnings - 24/7 Wall St. — 24/7 Wall St.
+  • [12-11] Michael Burry Is Bearish on These 5 ‘Recession-Proof’ Stocks Ahead of 2027 - Yahoo Finance — Yahoo Finance
+  • [12-11] Birkenstock Plunges 23% in Worst Day Since IPO; 'Big Short' Investor Burry Says He'll Buy More, Blames US - BigGo Finance — BigGo Finance
+  • [12-11] General Electric (GE) Could Be 9% Overvalued Following Burry Short Concerns - Simply Wall St — Simply Wall St</p>
+<p>🏦 机构/对冲基金:
+  • [12-11] Billionaire Paul Marshall's Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock - 24/7 Wall St. — 24/7 Wall St.
+  • [12-11] AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One - Benzinga — Benzinga
+  • [12-10] Billionaire Cliff Asness' AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter - 24/7 Wall St. — 24/7 Wall St.</p>
+<p>📰 市场/宏观:
+  • [12-11] How Gold and Silver Moved Around the 2026 Fed Rate Hikes - GoldSilver — GoldSilver
+  • [12-11] 10-year Treasury yield falls below September level after Fed hike - PrimeXBT — PrimeXBT
+  • [12-11] Fed Signals Two More Rate Hikes Amid Sticky Inflation - The Daily Economy — The Daily Economy
+  • [12-11] Chicago Fed Chief Warns Inflation Is 'Getting Worse' As Central Bank Members See More Hikes Next Year - International Business Times — International Business Times</p></div></details><details><summary><code>2026-12-11_08-41-46</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-11 08:41
 🦈 大空头/做空:
   • [12-10] Coca-Cola’s CFO: Staff “Forgot That You Got to Grow Volume.” Burry’s Short Looks Smarter - TIKR.com — TIKR.com
   • [12-10] Adobe's 2027 Revenue Forecast Lands About $1 Billion Short, and Michael Burry Says the Guide Is 'Feeding the Doom Loop' - BigGo Finance — BigGo Finance
@@ -713,43 +738,7 @@ DXY 103.70 ↑ MA200 100.03
   • [11-28] XRP, Dogecoin or Cardano: Which Holds Up Best Through a Fed Hike? - 24/7 Wall St. — 24/7 Wall St.
   • [11-28] US Dollar Eyes Weekly Gain On Fed Rate Hike Expectations - Forbes Middle East — Forbes Middle East
   • [11-28] Fed December Rate Hike Looms as Core Inflation Climbs to 3.3%: The Numbers - Around Prague — Around Prague
-  • [11-28] Gold rebounds 2.4% on 27 Nov as traders weigh Fed rate rises - Nation Thailand — Nation Thailand</p></div></details><details><summary><code>2026-11-28_08-38-55</code> </summary><div class="run-body"><p>📰 美股每日情报 | 11-28 08:38
-🧑💻 X大V (@aleabitoreddit):
-  • 2026-11-26 23:34 [MSFT] Mustafa Suleyman, CEO of $MSFT AI: “For all those people who keep predicting we're overbuilding chips / we aren't seeing jevon's paradox etc
-  • 2026-11-26 08:40 [BE,SNDK] Leopold’s Situational Awareness lost 65% in Q3, but was up 88.5% through September per WSJ I think there’s far more value in evaluating his </p>
-<p>🦈 大空头/做空:
-  • [11-27] 'Big Short' Investor Michael Burry Thinks This Chinese Stock Is Worth About 60% More Than Its Price. Should You Buy? - The Globe and Mail — The Globe and Mail
-  • [11-27] Michael Burry flagged report warning AI data center debt is mispriced - Quartz — Quartz
-  • [11-27] Michael Burry Sells Nasdaq-100 Puts, Shifting Portfolio Toward Long Bets - Businesskorea — Businesskorea
-  • [11-27] Michael Burry shifts focus to undervalued Chine... - Pluang — Pluang</p>
-<p>🏦 机构/对冲基金:
-  • [11-27] What fund managers have been buying amid the market sell-off - AFR — AFR
-  • [11-26] Goldman says hedge funds pile into shorts, with ETF shorts posting a 19-point weekly jump - investingLive — investingLive</p>
-<p>📰 市场/宏观:
-  • [11-28] Gold rebounds 2.4% on 27 Nov as traders weigh Fed rate rises - Nation Thailand — Nation Thailand
-  • [11-28] Markets Bet on Fed, ECB and BOE Rate Hikes Over the Next 12 Months as High Rates Could Last Until 2031 - KuCoin — KuCoin
-  • [11-27] Robust Employment Report Supports Further Fed Rate Hikes - The Conference Board — The Conference Board
-  • [11-27] Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide - Around Prague — Around Prague</p></div></details><details><summary><code>2026-11-27_08-30-16</code> </summary><div class="run-body"><p>📰 美股每日情报 | 11-27 08:30
-🧑💻 X大V (@aleabitoreddit):
-  • 2026-11-26 23:34 [MSFT] Mustafa Suleyman, CEO of $MSFT AI: “For all those people who keep predicting we're overbuilding chips / we aren't seeing jevon's paradox etc
-  • 2026-11-26 08:40 [BE,SNDK] Leopold’s Situational Awareness lost 65% in Q3, but was up 88.5% through September per WSJ I think there’s far more value in evaluating his 
-  • 2026-11-26 07:49 [LITE,NVDA] Wow, $LITE 's journey is incredible: &gt; Feb: EML sold out through 2027 &gt; March: $NVDA $2B+ agreement + capacity lockup &gt; April: Expected 2028
-  • 2026-11-26 06:17 [CRWV,META] $CRWV bankers are preparing a $4.5B loan sale, secured by GPUs for its $META contract. Initial pricing discussions are at 7%-7.5% with deman</p>
-<p>🦈 大空头/做空:
-  • [11-26] Michael Burry Says He’s Shorting The Market’s ‘Generals’ As Apple Flashes A Warning Last Seen In 2002 - Yahoo Finance — Yahoo Finance
-  • [11-26] Burry Turns Net Long After Selling Nasdaq 100 Puts - Briefs Finance — Briefs Finance
-  • [11-26] Michael Burry Just Flipped Bullish and Went on a Shopping Spree for Stocks - 24/7 Wall St. — 24/7 Wall St.
-  • [11-26] Michael Burry Turns Bullish, Exits Nasdaq Shorts but Eyes Nvidia at $200 - TradingView — TradingView</p>
-<p>🏦 机构/对冲基金:
-  • [11-26] Goldman says hedge funds pile into shorts, with ETF shorts posting a 19-point weekly jump - investingLive — investingLive
-  • [11-25] TAT Technologies to Sell 4.28 Million Shares at $32.50 in Israeli Private Placement, Raising About $136 Million - Avi-Go — Avi-Go
-  • [11-25] Palantir Technologies Shares Decline Following Institutional Selling : 기업주식정보 : JKN - 재경일보 — 재경일보
-  • [11-25] TAT Technologies to sell new shares equal to about 24% of its stock to Israeli institutions for about $139 million - MLQ.ai — MLQ.ai</p>
-<p>📰 市场/宏观:
-  • [11-26] Samsung's Lee Rejects Musk's Memory Chip Offer - 조선일보 — 조선일보
-  • [11-26] Global CEOs Flock to Samsung, SK Hynix Amid AI Memory Shortage — Even Musk's 'Conditional Offer' Fell Flat - BigGo Finance — BigGo Finance
-  • [11-26] Memory Semiconductor Shortage — Tech Giants Sramble for Samsung &amp; SK Hynix Chips - The Korea Daily — The Korea Daily
-  • [11-26] Memory shortage drives buyers to war rooms and five-year chip deals - MLQ.ai — MLQ.ai</p></div></details></div>
+  • [11-28] Gold rebounds 2.4% on 27 Nov as traders weigh Fed rate rises - Nation Thailand — Nation Thailand</p></div></details></div>
   </div>
 </details>
 <details class="job" open>
@@ -758,11 +747,13 @@ DXY 103.70 ↑ MA200 100.03
     <span class="job-meta">50 14 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-10T15:05</span>
+    <span class="job-last">2026-12-11T15:08</span>
   </summary>
   <div class="job-detail">
     <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
-    <div class="runs"><details><summary><code>2026-12-10_15-03-41</code> </summary><div class="run-body"><p>📉 A股模拟卖出 | 2026-12-10</p>
+    <div class="runs"><details><summary><code>2026-12-11_15-02-47</code> </summary><div class="run-body"><p>📉 A股模拟卖出 | 2026-12-11</p>
+<p>😴 空仓 — 无持仓需要管理</p>
+<p>💰 现金: ¥831,598</p></div></details><details><summary><code>2026-12-10_15-03-41</code> </summary><div class="run-body"><p>📉 A股模拟卖出 | 2026-12-10</p>
 <p>😴 空仓 — 无持仓需要管理</p>
 <p>💰 现金: ¥831,598</p></div></details><details><summary><code>2026-12-09_15-06-51</code> </summary><div class="run-body"><p>login success!
 logout success!
@@ -845,13 +836,7 @@ logout failed!
 <p>📊 当前持仓 (1只):
    🟢 拓普集团     601689  6200股 | 成本 44.99 | 现价 52.92 | +17.63%</p>
 <p>💰 现金: ¥556,180
-📈 总资产: ¥884,284 | 累计: -11.57%</p></div></details><details><summary><code>2026-11-20_17-58-27</code> </summary><div class="run-body"><p>login success!
-logout success!
-📉 A股模拟卖出 | 2026-11-20</p>
-<p>📊 当前持仓 (1只):
-   🟢 拓普集团     601689  6200股 | 成本 44.99 | 现价 48.11 | +6.93%</p>
-<p>💰 现金: ¥556,180
-📈 总资产: ¥854,462 | 累计: -14.55%</p></div></details></div>
+📈 总资产: ¥884,284 | 累计: -11.57%</p></div></details></div>
   </div>
 </details>
 <details class="job" open>
@@ -2128,10 +2113,10 @@ $NVDA
     <span class="job-meta">50 14 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-10T15:05</span>
+    <span class="job-last">2026-12-11T15:08</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
+    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: "><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
     <div class="runs"><details><summary><code>2026-12-11_15-02-36</code> </summary><div class="run-body"><p>📤 美股映射卖出 | 2026-12-11</p>
 <p>😴 空仓 — 无持仓需要管理</p>
 <p>💰 现金 ¥1,000,000</p></div></details><details><summary><code>2026-12-10_15-03-37</code> </summary><div class="run-body"><p>📤 美股映射卖出 | 2026-12-10</p>
