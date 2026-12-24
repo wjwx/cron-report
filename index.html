@@ -27,7 +27,7 @@
 </head>
 <body>
 <h1>📊 Cron 任务执行报告</h1>
-<div class="sub">生成时间: 2026-12-24 09:01:05 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
+<div class="sub">生成时间: 2026-12-24 11:30:47 | ✅=送达成功 ❌=微信送达失败 | 点击任务展开每次执行详情</div>
 
 <details class="job" open>
   <summary>
@@ -277,7 +277,9 @@ DXY 104.89 ↑ MA200 100.34
   </summary>
   <div class="job-detail">
     <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
-    <div class="runs"><details><summary><code>2026-12-23_09-42-51</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-23</p>
+    <div class="runs"><details><summary><code>2026-12-24_10-02-16</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-24</p>
+<p>⚠️ 候选文件过期 (生成于 2026-12-23, 今天 2026-12-24)
+今日不交易</p></div></details><details><summary><code>2026-12-23_09-42-51</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-23</p>
 <p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
 今日不买入</p></div></details><details><summary><code>2026-12-22_09-39-41</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-22</p>
 <p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
@@ -305,8 +307,6 @@ DXY 104.89 ↑ MA200 100.34
 <p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
 今日不买入</p></div></details><details><summary><code>2026-12-04_09-43-05</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-04</p>
 <p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
-今日不买入</p></div></details><details><summary><code>2026-12-03_09-42-30</code> </summary><div class="run-body"><p>🛒 美股映射买入 | 2026-12-03</p>
-<p>🔒 大盘门关闭 (HS300 3900.55 vs MA200 4585.13 (-14.9%))
 今日不买入</p></div></details></div>
   </div>
 </details>
@@ -315,12 +315,30 @@ DXY 104.89 ↑ MA200 100.34
     <span class="job-name">美股映射A股-信号</span>
     <span class="job-meta">50 8 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
-    ✅
-    <span class="job-last">2026-12-23T09:03</span>
+    ❌
+    <span class="job-last">2026-12-24T11:30</span>
   </summary>
   <div class="job-detail">
-    
-    <div class="runs"><details><summary><code>2026-12-23_09-03-41</code> </summary><div class="run-body"><p>🇨🇳 美股映射A股 | 2026-12-23</p>
+    <div class="err" title="live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat timed out before the coroutine was dispatched; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=Non</div>
+    <div class="runs"><details><summary><code>2026-12-24_10-02-18</code> </summary><div class="run-body"><p>🇨🇳 美股映射A股 | 2026-12-24</p>
+<p>⚠️ 美股数据过期(最新2026-12-22), 已刷新 0/7 失败:AVGO,MRVL,WDC,STX,ORCL,MA,SNPS</p>
+<p>🚪 大盘门: 🔒 关 (HS300 3900.55 vs MA200 4585.13 (-14.9%))</p>
+<p>📊 美股 20 日动量:
+  🔥 MRVL  → 603986 兆易创新: +43.0%
+  🔥 WDC   → 603986 兆易创新: +40.4%
+  🔥 STX   → 603986 兆易创新: +33.8%
+  🔥 AVGO  → 600183 生益科技: +31.6%
+  🔥 ORCL  → 601138 工业富联: +19.6%
+  🔥 SNPS  → 688521 芯原股份: +19.3%
+     MA    → 600570 恒生电子: +5.3%</p>
+<p>✅ 触发信号 4 个:
+  MRVL (+43.0%) → 603986 兆易创新 [corr 0.32]
+  AVGO (+31.6%) → 600183 生益科技 [corr 0.39]
+  ORCL (+19.6%) → 601138 工业富联 [corr 0.30]
+  SNPS (+19.3%) → 688521 芯原股份 [corr 0.25]</p>
+<p>📦 空仓</p>
+<p>🔒 大盘门关闭 — 今日不交易, 仅观察</p>
+<p>💰 现金 ¥1,000,000 | 初始 ¥1,000,000</p></div></details><details><summary><code>2026-12-23_09-03-41</code> </summary><div class="run-body"><p>🇨🇳 美股映射A股 | 2026-12-23</p>
 <p>⚠️ 美股数据过期(最新2026-12-21), 已刷新 7/7</p>
 <p>🚪 大盘门: 🔒 关 (HS300 3900.55 vs MA200 4585.13 (-14.9%))</p>
 <p>📊 美股 20 日动量:
@@ -512,19 +530,6 @@ DXY 104.89 ↑ MA200 100.34
 <p>⚪ 今日无信号 (无美股 20 日涨幅 &gt;12%)</p>
 <p>📦 空仓</p>
 <p>🔒 大盘门关闭 — 今日不交易, 仅观察</p>
-<p>💰 现金 ¥1,000,000 | 初始 ¥1,000,000</p></div></details><details><summary><code>2026-12-03_09-02-14</code> </summary><div class="run-body"><p>🇨🇳 美股映射A股 | 2026-12-03</p>
-<p>🚪 大盘门: 🔒 关 (HS300 3900.55 vs MA200 4585.13 (-14.9%))</p>
-<p>📊 美股 20 日动量:
-     MA    → 600570 恒生电子: +8.1%
-     AVGO  → 600183 生益科技: +6.1%
-     MRVL  → 603986 兆易创新: -10.3%
-     SNPS  → 688521 芯原股份: -15.9%
-     ORCL  → 601138 工业富联: -28.1%
-     WDC   → 603986 兆易创新: -31.3%
-     STX   → 603986 兆易创新: -32.3%</p>
-<p>⚪ 今日无信号 (无美股 20 日涨幅 &gt;12%)</p>
-<p>📦 空仓</p>
-<p>🔒 大盘门关闭 — 今日不交易, 仅观察</p>
 <p>💰 现金 ¥1,000,000 | 初始 ¥1,000,000</p></div></details></div>
   </div>
 </details>
@@ -533,12 +538,17 @@ DXY 104.89 ↑ MA200 100.34
     <span class="job-name">美股每日情报-08:15</span>
     <span class="job-meta">30 8 * * *</span>
     <span class="badge" style="background:#16a34a">ok</span>
-    ✅
-    <span class="job-last">2026-12-23T08:42</span>
+    ❌
+    <span class="job-last">2026-12-24T11:03</span>
   </summary>
   <div class="job-detail">
-    
-    <div class="runs"><details><summary><code>2026-12-23_08-42-38</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-23 08:42
+    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
+    <div class="runs"><details><summary><code>2026-12-24_10-02-16</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-24 10:02
+🧑💻 X大V (@aleabitoreddit):
+  • 2026-12-23 10:35 21h Translated from Chinese Show original I'm even starting to feel a little hesitant about publicly sharing new bottlenecks in the cutting-
+  • 2026-12-23 01:35 [AGLT] 6h I'm glad $AGLT is up +171% this past month and it's been my favorite public US humanoid name. I shared my longer term ideas on physical A
+  • 2026-12-23 00:14 [AXTI] 7h Apparently my bottleneck framework on InP substrates like $AXTI went into Swiss private banking reports... and subsequently analyzed by f
+  • 2026-12-22 17:06 [NVDA] 14h Wow, Ibiden capacity is nearly sold out nearly through 2035. Close to an entire decade of demand visibility is insane, with $NVDA doing</p></div></details><details><summary><code>2026-12-23_08-42-38</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-23 08:42
 🧑💻 X大V (@aleabitoreddit):
   • 2026-12-23 01:35 [AGLT] 6h I'm glad $AGLT is up +171% this past month and it's been my favorite public US humanoid name. I shared my longer term ideas on physical A
   • 2026-12-23 00:14 [AXTI] 7h Apparently my bottleneck framework on InP substrates like $AXTI went into Swiss private banking reports... and subsequently analyzed by f
@@ -738,25 +748,7 @@ DXY 104.89 ↑ MA200 100.34
   • [12-10] Seoul stocks open sharply higher after Fed's rate hike - The Korea Times — The Korea Times
   • [12-09] Here's how the Federal Reserve's latest rate hike could affect you - PBS — PBS
   • [12-09] Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ — WSJ
-  • [12-09] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera — Al Jazeera</p></div></details><details><summary><code>2026-12-09_09-03-23</code> </summary><div class="run-body"><p>📰 美股每日情报 | 12-09 09:03
-🧑💻 X大V (@aleabitoreddit):
-  • 2026-12-08 09:27 [BTC,CRCL] In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that: - "It could not be determined how severe the n
-  • 2026-12-08 07:40 [MU,SKHY,WDC] Just to add random color: - DRAM ( $MU / $SKHY ): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). HBM and server D
-  • 2026-12-07 22:16 [AXTI,GOOGL] I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. A hyperscaler like $GOOGL could t</p>
-<p>🦈 大空头/做空:
-  • [12-08] China’s Nvidia Chip Loophole: Nearly $7.5B in US Money - shattered.io — shattered.io
-  • [12-08] 'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? - Yahoo Finance — Yahoo Finance
-  • [12-08] Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays - Stocktwits — Stocktwits
-  • [12-08] Why 'Big Short' investor Michael Burry isn't giving up on a struggling toy seller - Business Insider — Business Insider</p>
-<p>🏦 机构/对冲基金:
-  • [12-09] Fund managers turn to cash amid tech sell-off - The Malaysian Reserve — The Malaysian Reserve
-  • [12-08] [Opening Market] KOSPI Rebounds Above 5,260 After Early 2% Plunge Amid Tech Selloff - Businesskorea — Businesskorea
-  • [12-07] AI selloff bargains? Top managers bet on these two fallen stars - Citywire — Citywire</p>
-<p>📰 市场/宏观:
-  • [12-08] Federal Reserve likely to raise rates to keep up inflation fight - The Hill — The Hill
-  • [12-08] Fed rate decision: what mortgage pros need to watch Wednesday - Mortgage Professional America — Mortgage Professional America
-  • [12-08] Fed expected to raise rates while Trump insists on lowering them - EL PAÍS English — EL PAÍS English
-  • [12-08] Dollar Awaits Fed’s 2027 Dot Plot as Markets Price Hikes Above September Projections - PrimeXBT — PrimeXBT</p></div></details></div>
+  • [12-09] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera — Al Jazeera</p></div></details></div>
   </div>
 </details>
 <details class="job" open>
@@ -1296,11 +1288,24 @@ logout success!
     <span class="job-meta">0 8 * * 1-5</span>
     <span class="badge" style="background:#16a34a">ok</span>
     ❌
-    <span class="job-last">2026-12-23T08:03</span>
+    <span class="job-last">2026-12-24T10:02</span>
   </summary>
   <div class="job-detail">
-    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed"><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
-    <div class="runs"><details><summary><code>2026-12-23_08-02-26</code> </summary><div class="run-body"><p>{
+    <div class="err" title="live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; delivery error: Weixin send failed: "><b>上次送达失败:</b> live adapter send failed: iLink sendmessage rate limited: ret=-2 errcode=None errmsg=prepare failed; live adapter delivery to weixin:o9cq80xwj7WcVzumQngYgah7nnlc@im.wechat failed: iLink sendmessage ra</div>
+    <div class="runs"><details><summary><code>2026-12-24_09-01-07</code> </summary><div class="run-body"><p>{
+  "source": "chrome_dom",
+  "total_fetched": 6,
+  "new_added": 1,
+  "posts": [
+    {
+      "id": "2135565033598001509",
+      "text": "21h\nTranslated from Chinese\nShow original\nI'm even starting to feel a little hesitant about publicly sharing new bottlenecks in the cutting-edge AI industries in China and the US\nFor all I know, I could post about something today and have the related products added to the export control list tomorrow haha\n359\n96\n2.9K",
+      "created_at_beijing": "2026-12-23 10:35:55 +0800",
+      "beijing_date": "2026-12-23",
+      "source_url": "https://x.com/aleabitoreddit/status/2135565033598001509"
+    }
+  ]
+}</p></div></details><details><summary><code>2026-12-23_08-02-26</code> </summary><div class="run-body"><p>{
   "source": "chrome_dom",
   "total_fetched": 5,
   "new_added": 4,
@@ -1659,54 +1664,6 @@ No tweets extracted. Is Chrome running and logged into x.com?</p></div></details
       "created_at_beijing": "2026-12-03 15:04:13 +0800",
       "beijing_date": "2026-12-03",
       "source_url": "https://x.com/aleabitoreddit/status/2128384798020534696"
-    }
-  ]
-}</p></div></details><details><summary><code>2026-12-03_08-02-31</code> </summary><div class="run-body"><p>{
-  "source": "chrome_dom",
-  "total_fetched": 7,
-  "new_added": 6,
-  "posts": [
-    {
-      "id": "2128064270047035672",
-      "text": "Little late on \n$MRVL\n note but industry read through:\n\n- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward\n\nThis is probably going to get interpreted negatively by everyone in headlines. Despite \n$MRVL\n previously modeling this back in October.",
-      "created_at_beijing": "2026-12-02 17:50:34 +0800",
-      "beijing_date": "2026-12-02",
-      "source_url": "https://x.com/aleabitoreddit/status/2128064270047035672"
-    },
-    {
-      "id": "2128032441537618405",
-      "text": "MOFCOM second order effects on AI supply chains ar…",
-      "created_at_beijing": "2026-12-02 15:44:05 +0800",
-      "beijing_date": "2026-12-02",
-      "source_url": "https://x.com/aleabitoreddit/status/2128032441537618405"
-    },
-    {
-      "id": "2128028799950581887",
-      "text": "So part of my research process is looking at finan…",
-      "created_at_beijing": "2026-12-02 15:29:37 +0800",
-      "beijing_date": "2026-12-02",
-      "source_url": "https://x.com/aleabitoreddit/status/2128028799950581887"
-    },
-    {
-      "id": "2128022432082804802",
-      "text": "$CRCL in the $40’s was probably the only non AI ad…",
-      "created_at_beijing": "2026-12-02 15:04:19 +0800",
-      "beijing_date": "2026-12-02",
-      "source_url": "https://x.com/aleabitoreddit/status/2128022432082804802"
-    },
-    {
-      "id": "2128008107796451554",
-      "text": "Had a similar observation following the market downturn!\n\nI've had growing numbers of hedge funds, VCs, and institutions reach out to me recently, despite growing retail pessimism around AI following Q3.\n\nMany offers to run my own hedge fund (very flattered), \nlot asking around",
-      "created_at_beijing": "2026-12-02 14:07:24 +0800",
-      "beijing_date": "2026-12-02",
-      "source_url": "https://x.com/aleabitoreddit/status/2128008107796451554"
-    },
-    {
-      "id": "2127921333439009279",
-      "text": "May legendary stock market guru Buffett rest in peace.",
-      "created_at_beijing": "2026-12-02 08:22:35 +0800",
-      "beijing_date": "2026-12-02",
-      "source_url": "https://x.com/aleabitoreddit/status/2127921333439009279"
     }
   ]
 }</p></div></details></div>
